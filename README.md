@@ -1,6 +1,8 @@
 # Boost X — make.fun bounty entry
 
-![make.fun bounty](https://make.fun/badge/boost-x-daily-20261216-2000.svg)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261216-2000.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261216-2000/rongjiexie264-debug/boost-x-daily-20261216/rank.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261216-2000/rongjiexie264-debug/boost-x-daily-20261216/reward.svg)](https://make.fun/bounty/boost-x-daily-20261216-2000)
 
 - Bounty: https://make.fun/bounty/boost-x-daily-20261216-2000
 - Prize pool: $100, 50 places
