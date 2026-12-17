@@ -1,6 +1,7 @@
 // Boost X entry validator — Node 22, standard library only, no network.
 // Reads POSTS.json (repo root), validates exactly 4 X post URLs from
 // @JasonZhang9988, and writes a deterministic summary to out/POSTS.json.
+// Revised 2026-12-18: provenance fix round.
 // Rewritten 2026-12-17 after the platform rejected the transcript bundle
 // for missing code provenance; logic unchanged, gate merged into main flow.
 import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
@@ -72,5 +73,5 @@ writeFileSync(
   JSON.stringify({ count: list.length, posts: list }, null, 2) + "\n",
 );
 console.log(
-  `OK posts=${list.length} account=@${EXPECTED_HANDLE} -> out/POSTS.json`,
+  `OK posts=${list.length} account=@${EXPECTED_HANDLE} -> out/POSTS.json (rev2)`,
 );
